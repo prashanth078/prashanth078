@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Prashanth M 👋
 
-<!--
-**prashanth078/prashanth078** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer | MCA Student
 
-Here are some ideas to get you started:
+I'm a BCA graduate currently pursuing MCA, passionate about software development, problem-solving, and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+- 🎓 BCA Graduate | MCA Pursuing
+- 💻 Learning Python, Data Structures & Algorithms
+- 🌐 Exploring Web Development
+- 🤖 Interested in AI and Software Engineering
+- 🚀 Focused on building practical projects and improving my technical skills
+
+Technical Skills
+
+- Languages: Python, HTML, CSS
+- Core Concepts: DSA, Programming Fundamentals
+- Tools: Git, GitHub, VS Code
+
+Projects
+
+- AI-Based Phishing Detection System
+- Python Programming Practice
+- Personal Portfolio Website
+
+Connect With Me
+
+- LinkedIn: "My LinkedIn Profile" (www.linkedin.com/in/prashanth-m-7a51bb421)
+- GitHub: "prashanth078" (https://github.com/prashanth078)
+
+---
+
+Learning continuously. Building consistently. Growing as a developer.## Hi there 👋
